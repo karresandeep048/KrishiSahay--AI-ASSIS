@@ -1,0 +1,13 @@
+[
+  { "keyword": "yellow leaves", "solution": "Nitrogen deficiency. Apply urea or compost." },
+  { "keyword": "spots", "solution": "Possible fungal infection. Use fungicide." },
+  { "keyword": "wilt", "solution": "Root rot or water stress. Check soil drainage." },
+  { "keyword": "brown edges", "solution": "Potassium deficiency. Apply potash fertilizer." },
+  { "keyword": "stunted growth", "solution": "Poor soil fertility or pest attack. Consider soil testing." },
+  { "keyword": "holes in leaves", "solution": "Insect pests like caterpillars. Use neem oil or insecticide." },
+  { "keyword": "powdery coating", "solution": "Powdery mildew. Spray sulfur-based fungicide." },
+  { "keyword": "black spots", "solution": "Bacterial leaf spot. Remove infected leaves and use copper fungicide." },
+  { "keyword": "drooping", "solution": "Underwatering or root disease. Check irrigation and soil health." },
+  { "keyword": "fruit rot", "solution": "Fungal infection. Ensure ventilation and apply fungicide." },
+  { "keyword": "pale leaves", "solution": "Iron deficiency. Apply iron chelates or foliar spray." }
+]
